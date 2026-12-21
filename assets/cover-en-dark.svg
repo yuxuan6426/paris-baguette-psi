@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="294" viewBox="0 0 960 294" role="img" aria-label="Paris Baguette · 26th to 25th, zero missed rows.">
+<title>Paris Baguette · 26th to 25th, zero missed rows.</title>
+<defs>
+ <pattern id="swiss-grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M0 24V0H24" fill="none" stroke="#172333" stroke-width="1.4"/></pattern>
+ <marker id="arrow" viewBox="0 0 10 10" refX="9.5" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5 0 10Z" fill="#92C5FF"/></marker>
+ <style>text{font-family:'PingFang SC','Microsoft YaHei','Noto Sans SC',system-ui,sans-serif}.tech{font-family:'Cascadia Code',Consolas,monospace;letter-spacing:1px}</style>
+</defs>
+<rect width="960" height="294" fill="#0B1120"/><rect x="1" y="1" width="958" height="292" fill="url(#swiss-grid)" stroke="#F8FAFC" stroke-width="1.6"/>
+<rect x="33" y="28" width="9" height="16" stroke="none" fill="#F97316"/>
+<text x="54" y="42" font-size="17" font-weight="650" fill="#C4D1DE" class="tech" text-anchor="start">FIG. 01   /   BAKERY   ·   SKILL</text>
+<text x="927" y="42" font-size="17" font-weight="660" fill="#92C5FF" class="tech" text-anchor="end">AI-NATIVE   /   LOCAL</text>
+<path d="M32 61H928" stroke="#3B5063" stroke-width="1.5" fill="none"/>
+<text x="34" y="104" font-size="21" font-weight="670" fill="#92C5FF" text-anchor="start">Paris Baguette   /   Monthly Close Skill</text>
+<text x="32" y="168" font-size="34" font-weight="750" fill="#F8FAFC" text-anchor="start">26th to 25th, zero missed rows.</text>
+<text x="34" y="217" font-size="20" font-weight="525" fill="#C4D1DE" text-anchor="start">Expand merged dates and combine dual stock counts.</text>
+<path d="M34 258H610" stroke="#3B5063" stroke-width="1.5" fill="none"/>
+<path d="M34 258v-12" stroke="#92C5FF" stroke-width="1.4" fill="none"/>
+<path d="M58 258v-6" stroke="#3B5063" stroke-width="1.4" fill="none"/>
+<path d="M82 258v-6" stroke="#3B5063" stroke-width="1.4" fill="none"/>
+<path d="M106 258v-6" stroke="#3B5063" stroke-width="1.4" fill="none"/>
+<path d="M130 258v-6" stroke="#3B5063" stroke-width="1.4" fill="none"/>
+<path d="M154 258v-12" stroke="#92C5FF" stroke-width="1.4" fill="none"/>
+<path d="M178 258v-6" stroke="#3B5063" stroke-width="1.4" fill="none"/>
+<path d="M202 258v-6" stroke="#3B5063" stroke-width="1.4" fill="none"/>
+<path d="M226 258v-6" stroke="#3B5063" stroke-width="1.4" fill="none"/>
+<path d="M250 258v-6" stroke="#3B5063" stroke-width="1.4" fill="none"/>
+<path d="M274 258v-12" stroke="#92C5FF" stroke-width="1.4" fill="none"/>
+<path d="M298 258v-6" stroke="#3B5063" stroke-width="1.4" fill="none"/>
+<path d="M322 258v-6" stroke="#3B5063" stroke-width="1.4" fill="none"/>
+<path d="M346 258v-6" stroke="#3B5063" stroke-width="1.4" fill="none"/>
+<path d="M370 258v-6" stroke="#3B5063" stroke-width="1.4" fill="none"/>
+<path d="M394 258v-12" stroke="#92C5FF" stroke-width="1.4" fill="none"/>
+<path d="M418 258v-6" stroke="#3B5063" stroke-width="1.4" fill="none"/>
+<path d="M442 258v-6" stroke="#3B5063" stroke-width="1.4" fill="none"/>
+<path d="M466 258v-6" stroke="#3B5063" stroke-width="1.4" fill="none"/>
+<path d="M490 258v-6" stroke="#3B5063" stroke-width="1.4" fill="none"/>
+<path d="M514 258v-12" stroke="#92C5FF" stroke-width="1.4" fill="none"/>
+<path d="M538 258v-6" stroke="#3B5063" stroke-width="1.4" fill="none"/>
+<path d="M562 258v-6" stroke="#3B5063" stroke-width="1.4" fill="none"/>
+<path d="M586 258v-6" stroke="#3B5063" stroke-width="1.4" fill="none"/>
+<rect x="650" y="83" width="276" height="178" stroke="#92C5FF" stroke-width="1.7" fill="#122746"/>
+<path d="M667 83h-17v17 M909 83h17v17 M650 244v17h17 M909 261h17v-17" stroke="#92C5FF" stroke-width="3.3" fill="none"/>
+<svg x="657" y="94" width="262" height="156" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 270 145">
+<defs><linearGradient id="lit" x2="0" y2="1"><stop stop-color="#fff9e3"/><stop offset="1" stop-color="#ffe4af"/></linearGradient>
+<g id="loaf" stroke="#9c5722" stroke-width="1.6" stroke-linecap="round"><rect width="9" height="33" rx="4.5" fill="#ffbc50"/><path d="m1 6 5 3m-5 3 5 3m-5 3 5 3"/></g></defs>
+<path fill="#e2eefc" d="M26 124q-14-23 5-48t42-19q10-42 56-42 60-2 76 44 44 0 41 40l-9 24z"/>
+<ellipse cx="135" cy="134" rx="119" ry="5" fill="#d3e0ef"/>
+<g fill="#fff" stroke="#12396c" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round">
+<rect x="57" y="40" width="156" height="93" fill="#16437e"/>
+<rect x="62" y="61" width="90" height="58" fill="url(#lit)"/><rect x="160" y="60" width="46" height="73" fill="#fffbf4"/>
+<rect x="165" y="68" width="36" height="47" fill="#fbe8c8"/><path d="M184 68v48m-19-18h36m-31 4v9m-62-49v57M62 95h90M62 115h90" fill="none"/>
+<path d="M76 64v9m59-9v9m-67 5q8-13 16 0zm59 0q8-13 16 0z" fill="#ffb749"/>
+<g stroke="#aa6426" stroke-width="1.6" fill="#fac05c">
+<path d="M69 94q2-10 11-10t11 10zm19 0q0-9 7-9t7 9zM115 94q0-12 12-12t15 12zM72 113q1-9 12-9t11 9zm44 0q0-9 7-9t7 9zm13 0q2-12 14-8l4 8z"/>
+<path d="m76 85 2 4m3-4 2 4m39-5 2 4m4-5 2 4m6-2 1 3" fill="none"/></g>
+<rect x="54" y="11" width="162" height="32" rx="4" fill="#10366b"/>
+<rect x="58" y="15" width="154" height="24" rx="1" fill="none" stroke="#f6c778" stroke-width=".9"/>
+<path d="M55 43h160l9 17v4q-7 11-16 0-8 11-16 0-8 11-16 0-8 11-16 0-8 11-16 0-8 11-16 0-8 11-16 0-8 11-16 0-8 11-16 0-8 11-16 0-9 11-18 0v-4z" fill="#fffaf1"/>
+<path d="m55 44-9 16v4q9 10 18 0v-4l6-16zm30 0-5 16v4q8 10 16 0v-4l4-16zm29 0-2 16v4q8 10 16 0V44zm30 0v20q8 10 16 0v-4l-2-16zm28 0 4 16v4q8 10 16 0v-4l-5-16zm29 0 7 16v4q8 10 16 0v-4l-9-16z" fill="#17457d" stroke="none"/>
+<path d="M46 60h178M54 131h166m-166 3h166" fill="none"/>
+<use href="#loaf" transform="translate(27 93) rotate(-16)"/><use href="#loaf" transform="translate(41 85) rotate(5)"/><use href="#loaf" transform="translate(53 91) rotate(19)"/>
+<path fill="#ffcf78" d="M28 108h33l-5 25H33z"/><path d="m31 115 27 1m-25 7h23m-18-14 2 23m11-23-2 23" fill="none" stroke="#a15b26" stroke-width="1.3"/>
+<path d="m221 103-7 30h24l-6-30zm11 0 11 30" fill="#fff8e7"/><path d="M223 112h6m-8 6h10m-11 6h12" stroke-width="1.8"/>
+</g><text x="135" y="31.8" font-size="13" text-anchor="middle" fill="#fff" font-family="Georgia,serif" font-weight="bold" letter-spacing="1.4">PARIS BAGUETTE</text>
+<path fill="#efa837" d="m32 32 3 9 8 3-8 3-3 9-3-9-8-3 8-3zm200-12 2 8 7 2-7 3-2 7-3-7-7-3 7-2zm10 51 2 6 6 2-6 2-2 6-2-6-6-2 6-2z"/></svg>
+</svg>
